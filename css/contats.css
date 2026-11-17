@@ -2,6 +2,7 @@
 
 .contact-section {
     height: 100vh;
+    color: #ebf0f5;
 }
 
 .contact-content {
@@ -14,10 +15,21 @@
     position: absolute;
 }
 
-.contact-sky {
+#contactNeuronWeb {
     width: 100%;
     height: 100vh;
-    background: linear-gradient(180deg, rgb(94, 144, 236) 24%, rgb(52, 144, 187) 86%);
+    height: 100svh;
+    background-color: #1d1d1d;
+}
+
+.contact-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+    background-color: #0000004b;
 }
 
 .contact-inner {
@@ -42,6 +54,7 @@
     width: 90px;
     height: 90px;
     background-color: #ebf0f5;
+    color: #1d1d1d;
     border-radius: 20px;
     display: flex;
     justify-content: flex-start;

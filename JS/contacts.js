@@ -14,10 +14,10 @@ function StartSection6() {
         Howtocontactme.Start()
     }
 
-    grassSimulationCanvas.StartGrassSimulation()
+    contactNeuronWebCanvas.StartNeuroneWeb()
 }
 
 
 function StopSection6() {
-    grassSimulationCanvas.StopGrassSimulation()
+    contactNeuronWebCanvas.StopNeuronWeb()
 }

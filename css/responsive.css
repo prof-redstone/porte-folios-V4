@@ -363,11 +363,6 @@
     .contact-links {
         flex-wrap: wrap;
     }
-
-    .contact-sky {
-        height: 100vh;
-        height: 100svh;
-    }
 }
 
 @media (max-width: 600px) {
