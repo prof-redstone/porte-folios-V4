@@ -275,76 +275,7 @@
 
     .skills-inner {
         width: 100%;
-        padding: 24px 16px 0;
-    }
-
-    .skills-panel {
-        width: 100%;
-        max-width: 720px;
-        flex-direction: column;
-        padding: 10px;
-    }
-
-    .skills-menu {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        width: 100%;
-        padding-bottom: 8px;
-        gap: 8px;
-    }
-
-    .skillsButon {
-        width: 100%;
-        min-width: 0;
-        height: auto;
-        min-height: 44px;
-        padding: 10px 8px;
-        border-radius: 10px;
-    }
-
-    .skillsButon span {
-        font-size: 0.85rem;
-        line-height: 1.2;
-        text-align: center;
-    }
-
-    .skillsButon:hover {
-        transform: none;
-    }
-
-    .skills-content {
-        width: 100%;
-        padding: 18px;
-    }
-
-    .skillsGrid {
-        position: static;
-        display: none;
-        width: 100%;
-        grid-template-columns: repeat(auto-fill, minmax(78px, 1fr));
-        justify-content: stretch;
-        gap: 10px;
-        opacity: 1;
-        visibility: visible;
-        transform: none;
-    }
-
-    .skillsGridShow {
-        display: grid;
-    }
-
-    .imgSkill {
-        width: 60px;
-        height: 60px;
-        margin-bottom: 8px;
-    }
-
-    .skillElement {
-        padding: 8px 4px;
-    }
-
-    .skillElement p {
-        font-size: 0.9rem;
+        padding: 24px 0 0;
     }
 
     .contact-section {
@@ -395,14 +326,8 @@
         font-size: 0.92rem;
     }
 
-    .skills-menu {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    #skillsBut7 {
-        grid-column: 1 / -1;
-        justify-self: center;
-        width: 50%;
+    .skills-carousel {
+        padding-bottom: 24px;
     }
 
     .BGcontacts,
@@ -423,8 +348,7 @@
 
 @media (hover: none) {
     .media-card:hover,
-    .img-carrousel:hover,
-    .skillsButon:hover {
+    .img-carrousel:hover {
         transform: none;
     }
 

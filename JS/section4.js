@@ -9,7 +9,7 @@ let OtherProjects = new AutoType({
 let OtherProjectsWritten = false
 
 function StartSection4() {
-    document.querySelectorAll(".carrousel-track").forEach(track => track.classList.add("carrousel-track--play"));
+    document.querySelectorAll('[id^="carrouselImages"] .carrousel-track').forEach(track => track.classList.add("carrousel-track--play"));
     if (!OtherProjectsWritten) {
         OtherProjectsWritten = true;
         OtherProjects.Start()
@@ -17,26 +17,31 @@ function StartSection4() {
 }
 
 function StopSection4() {
-    document.querySelectorAll(".carrousel-track").forEach(track => track.classList.remove("carrousel-track--play"));
+    document.querySelectorAll('[id^="carrouselImages"] .carrousel-track').forEach(track => track.classList.remove("carrousel-track--play"));
 }
 
 class Carousel {
-    constructor({ id, list, direction = "right" }) {
+    constructor({ id, list, direction = "right", itemSize = 200, gap = 20, renderItem }) {
         this.container = document.getElementById(id);
         this.list = list;
         this.direction = direction;
-        this.itemSize = 200;
-        this.gap = 20;
+        this.itemSize = itemSize;
+        this.gap = gap;
         this.slotDuration = 4000;
+        this.renderItem = renderItem || (item => this.buildItem(item));
     }
 
     generate() {
         const track = document.createElement("div");
         track.className = "carrousel-track" + (this.direction === "left" ? " carrousel-track--reverse" : "");
 
-        const firstSet = this.list.map(item => this.buildItem(item));
+        const firstSet = this.list.map(item => this.renderItem(item));
         firstSet.forEach(el => track.appendChild(el));
-        firstSet.forEach(el => track.appendChild(el.cloneNode(true)));
+        firstSet.forEach(el => {
+            const clone = el.cloneNode(true);
+            clone.setAttribute("aria-hidden", "true");
+            track.appendChild(clone);
+        });
 
         this.container.appendChild(track);
 

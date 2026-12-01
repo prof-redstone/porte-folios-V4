@@ -1,62 +1,48 @@
-.skillsButon {
-    width: 250px;
-    height: 70px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    user-select: none;
-    border: 0;
-    border-radius: 10px;
-    background: transparent;
-    color: inherit;
-    font: inherit;
-    cursor: pointer;
-    z-index: 10;
-    transition: all 0.5s cubic-bezier(0.25, 0.1, 0.25, 1);
-}
-
-.btnCategorySelect {
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
-    background-color: #ffffff;
-}
-
-.skillsButon:hover {    
-    transform: scale(1.05);
-}
-
-
-.skillsGrid {
-    position: absolute;
-    display: grid;
-    width: inherit;
-    grid-template-columns: repeat(auto-fill, 100px);
-    justify-content: space-between;
-    gap: 20px;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(20px);
-    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
-}
-
-.imgSkill {
-    width: 75px;
-    height: 75px;
-    object-fit: contain;
+.skills-inner {
     margin-bottom: 20px;
-}
-
-.skillsGridShow {
-    opacity: 1;
-    visibility: visible;
-    z-index: 5;
-    transform: translateY(0);
-}
-
-.skillElement {
-    padding: 10px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    text-align: center;
+}
+
+.skills-carousel {
+    width: 100%;
+    padding: 10px 0 40px;
+}
+
+.skills-carousel .carrousel-row {
+    margin: 14px 0;
+}
+
+.skills-carousel .cache_carrousel {
+    height: 150px;
+}
+
+.skill-card {
+    flex: none;
+    width: 150px;
+    height: 150px;
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
     user-select: none;
+}
+
+.skill-card img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.skill-card p {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-align: center;
 }

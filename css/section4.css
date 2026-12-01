@@ -23,7 +23,8 @@
 
 .carrousel-viewport {
     position: relative;
-    overflow-x: hidden;
+    overflow-x: clip;
+    overflow-y: visible;
     width: inherit;
 }
 
@@ -52,6 +53,7 @@
     border-radius: 5px;
     overflow: hidden;
     flex: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
 }
 
 .carrousel-name {

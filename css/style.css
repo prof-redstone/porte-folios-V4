@@ -262,24 +262,6 @@ h3{
     align-items: center;
 }
 
-.skills-panel {
-    display: flex;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
-    border-radius: 20px;
-    background-color: #ffffff;
-    padding: 10px;
-}
-
-.skills-menu {
-    display: flex;
-    flex-direction: column;
-}
-
-.skills-content {
-    width: 500px;
-    padding: 50px;
-}
-
 section[id] {
     scroll-margin-top: 70px;
 }
@@ -331,8 +313,7 @@ main:focus {
 
     .media-card:hover,
     .text-card:hover,
-    .img-carrousel:hover,
-    .skillsButon:hover {
+    .img-carrousel:hover {
         transform: none;
     }
 }

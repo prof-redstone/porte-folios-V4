@@ -258,3 +258,32 @@ var imagesCards3 = [{
   action: "ext/WaveSimulation/index.html"
 }
 ]
+
+var skillsList = [
+  { name: "C", icon: "img/ico/C.svg" },
+  { name: "C++", icon: "img/ico/Cpp.svg" },
+  { name: "Python", icon: "img/ico/Python.svg" },
+  //{ name: "OCaml", icon: "img/ico/OCaml.svg" },
+  { name: "Unity", icon: "img/ico/Unity.svg" },
+  { name: "Git", icon: "img/ico/Git.svg" },
+  { name: "HTML", icon: "img/ico/Html.svg" },
+  { name: "CSS", icon: "img/ico/Css.svg" },
+  { name: "JavaScript", icon: "img/ico/JavaScript.svg" },
+  { name: "NodeJS", icon: "img/ico/NodeJS.svg" },
+  { name: "Solidity", icon: "img/ico/Solidity.svg" },
+  { name: "SQL", icon: "img/ico/Sql.svg" },
+  { name: "Socket.io", icon: "img/ico/Socket_io.svg" },
+  { name: "SFML", icon: "img/ico/Sfml.svg" },
+  { name: "OpenGL", icon: "img/ico/OpenGL.svg" },
+  { name: "GLSL", icon: "img/ico/Glsl.webp" },
+  { name: "P5.js", icon: "img/ico/P5JS.svg" },
+  { name: "Processing", icon: "img/ico/Processing.svg" },
+  //{ name: "PyTorch", icon: "img/ico/PyTorch.svg" },
+  //{ name: "R", icon: "img/ico/Rstudio.webp" },
+  { name: "Photoshop", icon: "img/ico/Photoshop.svg" },
+  { name: "DaVinci Resolve", icon: "img/ico/DaVinci_Resolve.webp" },
+  { name: "Fusion 360", icon: "img/ico/Fusion360.svg" },
+  { name: "Arduino", icon: "img/ico/Arduino.webp" },
+  { name: "Raspberry Pi", icon: "img/ico/Raspberry.svg" },
+  { name: "Unix", icon: "img/ico/Unix.svg" }
+];
